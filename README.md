@@ -12,7 +12,7 @@ My focus is on **Rust for systems and embedded** — the kind of software where 
 ### 🐚 [rush](https://github.com/Moayad717/rush) — a Unix shell in Rust
 Building a POSIX-style shell from scratch. Not for novelty — to understand process management, file descriptor manipulation, signal handling, and what an OS actually exposes. Phase 1 done (REPL, builtins, error handling). Pipes and redirections in progress.
 
-### 🐴 [BitBite](https://github.com/Moayad717/bitbite) — ESP32 horse feeder system
+### 🐴 [BitBite-Master](https://github.com/Moayad717/BitBite-System-Master) — [BitBite-Controller](https://github.com/Moayad717/BitBite-System-Controller) — [BitBite-Website](https://github.com/Moayad717/BitBite-System-Website) — ESP32 horse feeder system
 Dual ESP32 WROOM system communicating via UART, with Firebase integration for remote scheduling and monitoring. Designed for real deployment on a working farm. Includes a chained OTA update architecture where ESP1 proxies firmware updates to ESP2 via GitHub Releases.
 
 ---
@@ -37,7 +37,7 @@ Systems software. OS internals. Rust-for-Linux. The parts of computing where you
 
 ## Find me
 
-- 💼 [LinkedIn](https://linkedin.com/in/moayad717)
+- 💼 [LinkedIn](https://linkedin.com/in/moayad-salloum-ba5981384)
 - ✍️ [Dev.to](https://dev.to/moayad717)
 - 📬 Open to remote embedded/systems roles and contracts — reach out directly
 
