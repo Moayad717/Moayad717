@@ -1,46 +1,49 @@
-# Moayad
+# Moayad (Aiko)
 
-Systems software engineer working at the intersection of embedded hardware and memory-safe software.
-Currently an MS student in Computer & Communications Engineering at LIU — building toward OS/kernel research and a PhD starting Fall 2027.
+systems person. i like the layer where software meets the machine and the machine fights back.
 
-My focus is on **Rust for systems and embedded** — the kind of software where correctness isn't optional and the hardware pushes back.
-
----
-
-## What I'm building
-
-### 🐚 [rush](https://github.com/Moayad717/rush) — a Unix shell in Rust
-Building a POSIX-style shell from scratch. Not for novelty — to understand process management, file descriptor manipulation, signal handling, and what an OS actually exposes. Phase 1 done (REPL, builtins, error handling). Pipes and redirections in progress.
-
-### 🐴 [BitBite-Master](https://github.com/Moayad717/BitBite-System-Master) — [BitBite-Controller](https://github.com/Moayad717/BitBite-System-Controller) — [BitBite-Website](https://github.com/Moayad717/BitBite-System-Website) — ESP32 horse feeder system
-Dual ESP32 WROOM system communicating via UART, with Firebase integration for remote scheduling and monitoring. Designed for real deployment on a working farm. Includes a chained OTA update architecture where ESP1 proxies firmware updates to ESP2 via GitHub Releases.
+Rust, Linux internals, eBPF, and a growing obsession with how chips actually work.
 
 ---
 
-## Background
+## poking at right now
 
-- **Embedded systems** — ESP32, FreeRTOS, I2C/UART/SPI, sensor integration, OTA, power management
-- **Linux systems** — custom OpenWrt build on Raspberry Pi, web interface and bash APIs for network management, parental controls, and router configuration
-- **Rust** — completed the book end-to-end including async/await, built multiple projects including a live TUI system monitor with `ratatui`
-- **Systems programming** — process lifecycle, file descriptors, Unix syscalls (learning by building)
-- **Teaching** — ran workshops on ESP32 development and Git/GitHub for developers moving from Arduino to production-grade embedded
-
-Currently scoping a master's thesis on on-device anomaly detection using a memory-safe Rust runtime on constrained hardware.
+- **eBPF in Rust** with Aya, watching what programs really do from inside the kernel
+- **Rust in the Linux kernel**, reading it, breaking it, learning from it
+- **Backend and distributed systems**, because things get fun when one machine isn't enough
+- **Hardware fundamentals**, going down from software to the silicon
 
 ---
 
-## Where I'm going
+## where i'm headed
 
-Systems software. OS internals. Rust-for-Linux. The parts of computing where you can't abstract away the machine.
+**ML Systems Engineer**
+`LLM inference` `profiling` `eBPF` `memory hierarchy` `Rust` `Go`
 
----
-
-## Find me
-
-- 💼 [LinkedIn](https://linkedin.com/in/moayad-salloum-ba5981384)
-- ✍️ [Dev.to](https://dev.to/moayad717)
-- 📬 Open to remote embedded/systems roles and contracts — reach out directly
+Making models run faster by finding out what the machine is really doing.
 
 ---
 
-*Currently in Lebanon. Available remotely anywhere.*
+## stuff i've built
+
+### [BitBite](https://github.com/Moayad717/BitBite-System-Master)
+An ESP32 horse feeder that runs on a real farm. Dual-chip setup, remote scheduling, and OTA updates that hop from one chip to the other. Real animals, real hunger, zero room for "works on my desk."
+Also: [Controller](https://github.com/Moayad717/BitBite-System-Controller) | [Website](https://github.com/Moayad717/BitBite-System-Website)
+
+### OpenWrt gateway
+A custom OpenWrt build on a Raspberry Pi, turned into a pocket-sized VPN router with its own web UI.
+
+### More in the repos below
+Terminal tools, Rust experiments, and whatever I got curious about that week.
+
+---
+
+## stack
+
+`Rust` `Go` `C` `Linux` `eBPF` `ESP32` `FreeRTOS`
+
+---
+
+## find me
+
+[GitHub](https://github.com/Moayad717) | [LinkedIn](https://linkedin.com/in/moayad-salloum-ba5981384)
