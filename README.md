@@ -2,48 +2,57 @@
 
 systems person. i like the layer where software meets the machine and the machine fights back.
 
-Rust, Linux internals, eBPF, and a growing obsession with how chips actually work.
+mostly the Linux kernel, eBPF and Rust. half the time i'm figuring out how a system works, the other half how it breaks and how to stop that.
 
 ---
 
-## poking at right now
+## what i do
 
-- **eBPF in Rust** with Aya, watching what programs really do from inside the kernel
-- **Rust in the Linux kernel**, reading it, breaking it, learning from it
-- **Backend and distributed systems**, because things get fun when one machine isn't enough
-- **Hardware fundamentals**, going down from software to the silicon
+**Systems & Security Engineer**
+`Linux kernel` `memory management` `eBPF` `runtime security` `isolation` `Rust`
 
 ---
 
-## where i'm headed
+## research
 
-**ML Systems Engineer**
-`LLM inference` `profiling` `eBPF` `memory hierarchy` `Rust` `Go`
+### [Tell the Kernel, Don't Bypass It](https://github.com/Moayad717/tell-the-kernel)
+my master's thesis, done with Yousef R. Younis. give an LLM a bit less memory than it needs and it doesn't slow down a little, it falls off a cliff. miss 16 to 19% and about 95% of the speed is gone, because Linux keeps throwing away exactly what the model needs next.
 
-Making models run faster by finding out what the machine is really doing.
+the fix isn't going around the kernel, it's talking to it. lock the right parts, say which layer is next and which one is done, and you get **2.7 to 3.1 times stock speed on six models** with the same output.
+
+inside: an eBPF recorder in Rust, llama.cpp patches, a Rust kernel module, and the data, including the ideas that didn't work. paper submitted to the Journal of Systems Architecture.
+
+### Compilers and constant-time crypto
+what happens to carefully written crypto code after the compiler is done with it. repo coming soon.
+
+<!-- PLACEHOLDER: copy this block for each new research repo, then move it out of the comment
+
+### [Repo name](https://github.com/Moayad717/repo-name)
+one or two lines: the question, then what you found.
+
+-->
 
 ---
 
 ## stuff i've built
 
-### [BitBite](https://github.com/Moayad717/BitBite-System-Master)
-An ESP32 horse feeder that runs on a real farm. Dual-chip setup, remote scheduling, and OTA updates that hop from one chip to the other. Real animals, real hunger, zero room for "works on my desk."
-Also: [Controller](https://github.com/Moayad717/BitBite-System-Controller) | [Website](https://github.com/Moayad717/BitBite-System-Website)
+### BitBite
+an IoT feeding platform for horse farms, piloted on a real farm. ESP32 firmware in C++, a Linux hub that keeps working offline, and a cloud side, both in Rust. updates are signed and checked on the device, so it doesn't have to trust the cloud. real animals, real hunger, zero room for "works on my desk." private code, so no link.
 
-### OpenWrt gateway
-A custom OpenWrt build on a Raspberry Pi, turned into a pocket-sized VPN router with its own web UI.
+### [OpenWrt gateway](https://github.com/Moayad717/MY-Smart-Bridge-Router)
+a custom OpenWrt build on a Raspberry Pi, turned into a pocket-sized VPN router with its own web UI. senior project, also with Yousef.
 
-### More in the repos below
-Terminal tools, Rust experiments, and whatever I got curious about that week.
+### [Nushell #17847](https://github.com/nushell/nushell/pull/17847)
+merged fix for a silent data-loss bug in `rm`. shipped in v0.112.0.
 
 ---
 
 ## stack
 
-`Rust` `Go` `C` `Linux` `eBPF` `ESP32` `FreeRTOS`
+`Rust` `C` `C++` `Python` `Go` `Linux` `eBPF` `QEMU` `ESP32` `FreeRTOS`
 
 ---
 
 ## find me
 
-[GitHub](https://github.com/Moayad717) | [LinkedIn](https://linkedin.com/in/moayad-salloum-ba5981384)
+[LinkedIn](https://www.linkedin.com/in/moayad-salloum) | [ORCID](https://orcid.org/0009-0000-0800-512X)
